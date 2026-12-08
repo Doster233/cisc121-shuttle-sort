@@ -55,7 +55,7 @@ Eight automated tests passed. The sample ranking, navigation, and invalid input 
 
 ## Render Link
 
-Deployment pending — add the verified Render URL before submission.
+(https://cisc121-shuttle-sort.onrender.com)
 
 ## Author & AI Acknowledgment
 
