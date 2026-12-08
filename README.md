@@ -8,7 +8,7 @@ Input is a list of dictionaries containing a stop name and an integer count. The
 
 ## Demo
 
-![Merge Sort demonstration](screenshots/final-merge.jpg)
+![Merge Sort demonstration](/final-merge.jpg)
 
 Click **Start sort**, then **Next step**, then **Finish**. Blue cards show the left group, orange cards the right group, and green cards the merged result. Each step shows the current group being processed.
 
